@@ -1,16 +1,13 @@
-## Hi there 👋
+I am Aadnesh Siddhesh Pingale
 
-<!--
-**aadneshp7799/aadneshp7799** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+                                                This is about my section
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+                                🔭 I’m currently working on learning new programming languages
+                                         🌱 I’m currently learning Web languages 
+                                       📫 How to reach me: aadneshpingale@gmail.com
+                                                  - 😄 Pronouns: HE/HIM
+                                     - 💻 MY goal is to become cybersecurity engineer
+                                                 🚴🏻 I'M a mad cyclist
