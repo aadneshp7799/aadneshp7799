@@ -12,5 +12,5 @@
                                                  🚴🏻 I'M a mad cyclist
                                      🚘 I'M passionate about automotive and motorcycles 
                                               📷 I love to capture things 
+                                              🌈 Figuring out life and tech 
                                               
-                                           
